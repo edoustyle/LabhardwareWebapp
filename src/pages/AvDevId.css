@@ -1,0 +1,49 @@
+/* HomePage.css */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+
+.perfil-content {
+  --background: none;
+  background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif'); /* Cor de fundo para verificar aplicação de estilo */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Garantir que ocupa toda a altura da tela */
+  width: 100vw; /* Garantir que ocupa toda a largura da tela */
+  display: flex;
+  flex-direction: column;
+}
+logout-button{
+  height: 100vh;
+}
+.title {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.ion-text-end {
+  display: flex;
+  align-items: center;
+}
+
+.custom-button1::part(native) {
+  border: 1px solid white;
+}
+
+.native-input {
+  width: 130px;
+  padding: 3px;
+  border: 0px solid blue;
+  background: transparent;
+  font-size: 16px;
+  color: inherit;
+  outline: none;
+}
+
+.native-input::placeholder {
+  color: #999;
+}

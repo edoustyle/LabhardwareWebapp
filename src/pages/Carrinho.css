@@ -1,0 +1,120 @@
+/* Mantenha os imports e estilos globais existentes */
+
+.carrinho-content {
+  --background: none;
+  background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Card principal */
+ion-card {
+  margin: 16px;
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+}
+
+/* Item do carrinho */
+.cart-item {
+  --padding-start: 0;
+  --inner-padding-end: 0;
+  --background: transparent;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+.cart-item-content {
+  display: flex;
+  width: 100%;
+  padding: 8px;
+  align-items: center;
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-right: 16px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h2 {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.cart-item-info p {
+  margin: 4px 0;
+  gap: 2px;
+  font-size: 0.9rem;
+  margin: 4px 0;
+  color: var(--ion-color-medium);
+}
+
+.cart-item-actions {
+  display: flex;
+  padding: 8px;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quantity-input {
+  width: 60px;
+  text-align: end;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+/* Total */
+.summary-item {
+  --background: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 1.0rem;
+  font-weight: bold;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+  ion-card {
+    margin: 24px auto;
+    max-width: 800px;
+  }
+  
+  .cart-item {
+    flex-direction: row;
+  }
+  
+  .cart-item-actions {
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    padding-left: 0px;
+  }
+  
+  .cart-item-image {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-item-image {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .cart-item-info h2 {
+    font-size: 0.9rem;
+  }
+  
+  .quantity-input {
+    width: 50px;
+    padding: 6px;
+  }
+}

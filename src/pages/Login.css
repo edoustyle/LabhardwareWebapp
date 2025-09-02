@@ -1,0 +1,196 @@
+/* Login.css */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+.login-content {
+    --background: none; /* Remove o fundo padrão do Ionic */
+    background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif') no-repeat center center fixed;
+    background-size: cover; /* Garante que a imagem cubra todo o fundo */
+    min-height: 100vh; /* Faz com que o fundo ocupe a altura total da página */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.login-content .header h1 {
+    color: #000000;
+    font-size: 1.3rem;
+    text-align: center;
+    font-family:'Fonte_tcc';
+}
+
+.login-content .header p {
+    color: #1f88ff;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* Customização do botão padrão */
+.login-content .login-button {
+    --background: #606160; /* Cor de fundo padrão */
+    --color: white; /* Cor do texto padrão */
+    --background-activated: #000000; /* Quando pressionado */
+    --background-focused: #000000; /* Quando em foco */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family:'Fonte_tcc';
+}
+
+/* Cor ao passar o mouse */
+.login-content .login-button:hover {
+    --background: #1f88ff; /* Fundo preto */
+    --color: #ffffff; /* Texto branco */
+    border-radius: 10px;
+}
+
+.login-content .cadastre-se-button {
+    --background: none;
+    --color: #1f88ff;
+    font-family:'Fonte_tcc';
+}
+
+.login-content .cadastre-se-button:hover {
+    --background: #1f88ff;
+    --color: #fff;
+}
+
+.login-content ion-button.login-button:hover {
+    background-color: #000000 !important; /* Preto forte */
+    color: #ffffff !important; /* Texto branco */
+}  
+
+.login-content .custom-grid {
+    background-color: rgb(255, 255, 255); /* Cor de fundo do quadrado */
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 20 4px 6px rgba(20, 20, 20, 0.1); /* Sombra para destacar */
+    padding: 20px; /* Espaço interno */
+    max-width: 400px; /* Largura máxima do quadrado */
+    margin: auto; /* Centraliza o quadrado */
+}
+
+.login-content .rounded-box {
+    background-color: rgb(118, 118, 118); /* Cor de fundo do quadrado */
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 3px 4px 6px rgba(20, 20, 20, 0.1); /* Sombra para destacar */
+    padding: 20px; /* Espaço interno */
+    max-width: 400px; /* Largura máxima do quadrado */
+    margin: auto; /* Centraliza e adiciona espaço acima */
+    margin-top: 10%;
+}
+
+.login-content .logo-container {
+    display: flex;
+    align-items: center; /* Alinha a imagem e o texto verticalmente */
+    justify-content: center; /* Centraliza a logo e o texto horizontalmente */
+}
+
+.login-content .logo {
+    width: 40px; /* Ajuste o tamanho da logo conforme necessário */
+    height: 40px;
+    margin-left: -20px; /* Espaço entre a logo e o título */
+    margin-right: 2%;
+}
+
+/* Ajustar o fundo e o texto do input */
+.login-content ion-input {
+    background-color: #ffffff9b !important; /* Cor de fundo do campo de entrada */
+    color: #000 !important; /* Cor do texto no input */
+    border-radius: 5px; /* Bordas arredondadas */
+    border: 1;
+    border-bottom: 1px solid #000000;
+    border-top: 1px solid #000000;
+    border-left: 1px solid #000;
+    border-right: 1px solid #000;
+    margin-top: 1%;
+    padding: 10px; /* Padding para o input */
+    left: -10px;
+}
+
+/* Alterar a cor do texto do placeholder */
+.login-content ion-input::part(input) {
+    --placeholder-color: #808080; /* Cor do texto do placeholder */
+}
+
+/* Ajustar a cor do label */
+.login-content ion-label {
+    color: #000000 !important; /* Cor do texto do label */
+    margin-left: 1%;
+    font-size: 1.2em;
+    font-family:'Fonte_tcc';
+}
+
+/* Se necessário, ajuste a cor do texto do campo de entrada */
+.login-content ion-input input {
+    color: #000 !important;
+    margin-left: 2%;
+}
+
+.login-content .input-box {
+    border: 2px solid #000000; /* Cor e espessura do contorno */
+    border-radius: 10px; /* Bordas arredondadas */
+    padding: 1%; /* Espaçamento interno */
+    margin-bottom: 15px; /* Espaçamento entre os campos */
+    background-color: #f9f9f9; /* Cor de fundo do retângulo */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra para dar destaque */
+}
+
+.login-content .input-box ion-label {
+    font-size: 14px; /* Tamanho do texto */
+    color: #0078ff; /* Cor do texto do label */
+    margin-bottom: 5px; /* Espaçamento abaixo do label */
+}
+
+.login-content .input-box ion-input {
+    --background: transparent; /* Remove fundo padrão do Ionic */
+    --padding-start: 0;
+    --color: #000; /* Cor do texto digitado */
+}
+
+.message-text {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+}  
+
+.forgot-password {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #000;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+.forgot-password:hover {
+    color: #0078ff;
+}  
+
+.nao-tenho-conta {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #000;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+.nao-tenho-conta:hover {
+    color: #0078ff;
+}
+
+.nao-tenho-conta-container{
+    margin-top: 5px;
+    align-items: end;
+    text-align: end;
+}
+
+.forgot-password-container{
+    margin-top: 5px;
+}

@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+
+.emprestar-content {
+  --background: none;
+  background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif'); /* Cor de fundo para verificar aplicação de estilo */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Garantir que ocupa toda a altura da tela */
+  width: 100vw; /* Garantir que ocupa toda a largura da tela */
+  display: flex;
+  flex-direction: column;
+}
+logout-button{
+  height: 100vh;
+}
+.title23 {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+ion-button.custom-button2::part(native) {
+    width: 180px;
+    font-size: 16px;
+    font-family: 'Fonte_TCC';
+    color: black;
+    background-color: white !important;
+    border-radius: 8px;
+    text-transform: none;
+    display: block;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid white;
+}
+
+ion-button.custom-button::part(native):hover {
+    background-color: #0056b3 !important;
+    color: white;
+}
+
+ion-row.custom-row::part(native){
+    background-color: blue !important;
+}
+
+ion-button.custom-button-final::part(native) {
+    width: 180px;
+    font-size: 16px;
+    font-family: 'Fonte_TCC';
+    color: black;
+    background-color: white !important;
+    border-radius: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    text-transform: none;
+    display: block;
+    margin-top: 10px;
+}
+  
+ion-button.custom-button-final::part(native):hover {
+    background-color: #0056b3 !important;
+    color: white;
+}
+.custom-grid26 {
+    width: 100%; /* Ajusta a largura para ocupar mais espaço na tela */
+    max-width: 1400px; /* Define uma largura máxima para telas maiores */
+    overflow-y: auto; /* Adiciona uma barra de rolagem vertical quando necessário */
+    height: 80vh; /* Limita a altura para 80% da altura da viewport */
+    border: 0px solid #ccc; /* Opcional: Adiciona uma borda para visualização */
+    background-color: transparent; /* Opcional: Define uma cor de fundo */
+    justify-content: center;
+    align-items: center;
+    display:flex;
+     /* Espaçamento entre os blocos */
+    flex-wrap: wrap;
+}
+.custom-row26 {
+    border: 0px solid #ccc;
+    width: 100%;
+    display: flex;
+    align-items: center; /* Alinha verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    flex-wrap: wrap; /* Mantém responsivo */
+    margin-bottom: 20px;
+}
+
+.custom-button-final {
+    margin-top: 0px; /* Espaçamento acima do botão "Finalizar Compra" */
+}
+
+.image-container36 {
+    width: 300px;
+    padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    position: relative;
+    border: 0px solid #ccc;
+    background-color: transparent;
+    overflow: hidden;
+  }
+.image-preview36 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* Layout responsivo */
+.image-col {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    justify-items: center;
+  }
+.regras-label{
+    white-space: nowrap;
+    margin-left: 0px;
+}
+.regras-label2{
+    justify-items: start;
+    text-align: start;
+}
+.teste35{
+    max-width: 20px;
+}
+.botao-cancelar {
+    margin-left: 10px;
+    cursor: pointer;
+    color: red;
+  }
+
+/* Estilo para a data alterada */
+.data-destacada {
+    font-weight: bold;
+    color: #3880ff; /* Cor azul do Ionic */
+  }
+
+/* Layout para telas maiores (computadores) */
+@media (min-width: 768px) {
+   
+    .image-col {
+        display: flex;
+        margin-top: 0px;
+        align-items: start;
+        justify-content: start;
+        justify-items: start;
+    }
+}
+/* Layout para telas maiores (computadores) */
+@media (max-width: 768px) {
+    .custom-grid26 {
+        margin-top: auto;
+        height: 90%;
+    }
+
+    .tafarel{
+        margin-top: -10px;
+    }
+}

@@ -1,0 +1,74 @@
+/* HomePage.css */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+
+.admin-page-content {
+  --background: none;
+  background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif'); /* Cor de fundo para verificar aplicação de estilo */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Garantir que ocupa toda a altura da tela */
+  width: 100vw; /* Garantir que ocupa toda a largura da tela */
+  display: flex;
+  flex-direction: column;
+}
+logout-button{
+  height: 100vh;
+}
+.title {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.ion-text-end {
+  display: flex;
+  align-items: center;
+}
+
+/* Estilos para a página de administração */
+
+.status-banner {
+  margin-bottom: 24px;
+}
+
+.status-card {
+  height: 100%;
+  text-align: center;
+  background: rgb(37, 37, 37);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.status-card ion-badge {
+  font-size: 1.5rem;
+  padding: 8px 16px;
+  margin-bottom: 12px;
+}
+
+.stats-section {
+  margin-bottom: 32px;
+}
+
+.stats-card {
+  height: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(220, 145, 145, 0.08);
+}
+
+.badge-content {
+  color: #000;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  
+  .status-card {
+    margin-bottom: 16px;
+  }
+}

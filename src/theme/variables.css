@@ -1,0 +1,43 @@
+
+
+/* ===== ESTILOS ESPECÍFICOS PARA IONSELECT (TEMA ESCURO) ===== */
+body.dark {
+  /* Texto das opções no IonSelect */
+  --ion-select-option-color: #e0e0e0 !important;
+
+  /* Corrige o popover/alert (menu de opções) */
+  ion-popover.select-popover,
+  .alert-wrapper {
+    --background: var(--ion-background-color) !important;
+    --ion-text-color: #e0e0e0 !important;
+  }
+
+  /* Corrige o texto do placeholder */
+  ion-select::part(placeholder) {
+    color: rgba(188, 188, 188, 0.6) !important;
+  }
+  ion-searchbar {
+    --background: var(--ion-background-color) !important;
+    --color: var(--ion-text-color) !important;
+  }
+}
+
+/* ===== ESTILOS GLOBAIS PARA IONSELECT (EVITA BUGS NO SAMSUNG INTERNET) ===== */
+ion-select,
+ion-select-option {
+  color: var(--ion-text-color) !important;
+}
+ion-searchbar, ion-card-title {
+  --color: var(--ion-text-color) !important;
+}
+
+/* Corrige o fundo do popover no Samsung Internet */
+ion-popover.select-popover {
+  --background: var(--ion-background-color) !important;
+}
+
+/* Corrige o texto das opções no popover */
+.select-interface-option,
+.alert-radio-label {
+  color: var(--ion-text-color) !important;
+}

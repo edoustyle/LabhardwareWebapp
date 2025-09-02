@@ -1,0 +1,74 @@
+/* HomePage.css */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+
+/*h2{
+    font-family: 'Fonte_TCC';
+}*/
+
+ion-button.custom-button-tirar-foto::part(native) {
+  font-size: 16px;
+  font-family: 'Fonte_TCC';
+  color: black;
+  background-color: white !important;
+  border-radius: 8px;
+  text-transform: none;
+  display: block;
+}
+
+ion-button.custom-button-tirar-foto::part(native):hover {
+  background-color: #0056b3 !important;
+  color: white;
+}
+
+.custom-button-tirar-foto{
+  width: 160px;
+  border: 0px solid white;
+  white-space: nowrap;
+}
+
+.native-input {
+  width: 130px;
+  padding: 3px;
+  border: 0px solid blue;
+  background: transparent;
+  font-size: 16px;
+  color: inherit;
+  outline: none;
+}
+
+.native-input::placeholder {
+  color: #999;
+}
+
+/* Estilos para o modal personalizado */
+.custom-modal {
+  --width: 70%; /* Largura do modal */
+  --height: 70%; /* Altura do modal */
+  --border-radius: 15px; /* Borda arredondada */
+  --box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); /* Sombra */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilos para o conteúdo do modal */
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Estilos para o vídeo da câmera */
+.camera-video {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}

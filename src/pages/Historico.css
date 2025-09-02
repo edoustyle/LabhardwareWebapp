@@ -1,0 +1,74 @@
+/* HomePage.css */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+
+.historico-content {
+  --background: none;
+  background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif'); /* Cor de fundo para verificar aplicação de estilo */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Garantir que ocupa toda a altura da tela */
+  width: 100vw; /* Garantir que ocupa toda a largura da tela */
+  display: flex;
+  flex-direction: column;
+}
+logout-button{
+  height: 100vh;
+}
+.title {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+.ion-text-end {
+  display: flex;
+  align-items: center;
+}
+.historico-content .custom-grid {
+  background-color: rgb(255, 255, 255); /* Cor de fundo do quadrado */
+  border-radius: 15px; /* Bordas arredondadas */
+  box-shadow: 20 4px 6px rgba(20, 20, 20, 0.1); /* Sombra para destacar */
+  padding: 220px; /* Espaço interno */
+  margin: auto; /* Centraliza o quadrado */
+  height:80%;
+  width: 90%;
+  margin-top: 5%;
+}
+.imagem-ferramenta {
+  margin-left: 0px;
+}
+.responsive-card {
+  background-color: none;
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+.custom-select {
+  border-bottom: 1px solid rgb(83, 83, 83) !important;
+  opacity: 1 !important;
+  margin-top: -10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 10px 20px;
+  color: var(--ion-color-medium);
+  margin-bottom: -10px;
+}
+
+/* Para desktop - layout normal */
+@media (max-width: 768px) {
+  .imagem-ferramenta {
+    width: 200px;  /* Defina o tamanho fixo da largura */
+    height: 160px; /* Defina o tamanho fixo da altura */
+    object-fit: contain; /* Faz com que a imagem preencha a área, cortando o excesso para ajustar ao retângulo */
+    border-radius: 8px; /* Opcional, para bordas arredondadas */
+    object-position: center; /* Garante que o centro da imagem seja sempre visível */
+    margin-right: 16px;
+  }
+}

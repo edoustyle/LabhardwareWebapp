@@ -1,0 +1,100 @@
+/* HomePage.css */
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@font-face {
+    font-family: 'Fonte_tcc';
+    src: url('../fonte/Chicle,Sour_Gummy/Chicle/Chicle-Regular.ttf') format('truetype');
+}
+
+.home-page-content {
+  --background: none;
+  background: url('../images/padrao-de-placa-de-circuito_1134901-186790.avif'); /* Cor de fundo para verificar aplicação de estilo */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Garantir que ocupa toda a altura da tela */
+  width: 100vw; /* Garantir que ocupa toda a largura da tela */
+  display: flex;
+  flex-direction: column;
+}
+logout-button{
+  height: 100vh;
+}
+.title {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.ion-text-end {
+  display: flex;
+  align-items: center;
+}
+.imagem-ferramenta {
+  width: 200px;  /* Defina o tamanho fixo da largura */
+  height: 160px; /* Defina o tamanho fixo da altura */
+  object-fit: contain; /* Faz com que a imagem preencha a área, cortando o excesso para ajustar ao retângulo */
+  border-radius: 8px; /* Opcional, para bordas arredondadas */
+  object-position: center; /* Garante que o centro da imagem seja sempre visível */
+  margin-right: 16px;
+}
+
+ion-label h2 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff; /* Cor do título */
+}
+/* Estilo para o IonInput */
+ion-input {
+  font-size: 18px; /* Aumenta o tamanho do texto no input */
+  width: 100%;
+}
+
+/* Estilo para o placeholder do IonInput */
+ion-input::part(native-input)::placeholder {
+  font-size: 18px; /* Aumenta o tamanho do placeholder */
+  color: #999; /* Opcional: muda a cor do placeholder */
+}
+ion-label p {
+  font-size: 14px;
+  color: #666; /* Cor do texto */
+}
+ion-select {
+  border: px solid #ccc;
+  border-radius: 4px;
+  padding: 8px;
+}
+ion-input{
+  margin-left: 10px;
+}
+ion-button ion-icon {
+  margin-right: 6px; /* Ajuste o valor conforme necessário */
+}
+/* No seu CSS global */
+ion-popover {
+  --width: 140px;
+  --max-width: 100%;
+  --box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  --max-width: '90vw';  /*Limita a largura em telas pequenas*/
+}
+
+ion-popover::part(content) {
+  border-radius: 12px;
+}
+
+ion-button.custom-botex::part(native) {
+  font-size: 16px;
+  font-family: 'Fonte_TCC';
+  color: black;
+  background-color: white !important;
+  border-radius: 8px;
+  margin-left: auto;
+  margin-right: auto;
+  text-transform: none;
+  display: block;
+  margin-top: 10px;
+}
+
+ion-button.custom-botex::part(native):hover {
+  background-color: #0056b3 !important;
+  color: white;
+}

@@ -1,0 +1,9 @@
+[build]
+  base = "/"
+  publish = "dist"
+  command = "npm run build"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Type = "application/javascript"
